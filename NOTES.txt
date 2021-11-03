@@ -1,0 +1,5 @@
+This repository contains a patched wlroots for PowerVR devices.
+Unfortunately, this is not upstreamable, both in wlroots and in PostmarketOS: https://gitlab.com/postmarketOS/pmaports/-/merge_requests/2573/
+
+There's a newer working wlroots branch, but phosh is not able to run with this newer one:
+https://github.com/tmlind/wlroots/commits/pvr-gles2-0.14.1
